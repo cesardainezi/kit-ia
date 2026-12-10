@@ -111,12 +111,17 @@ Ao final, devo ter o resumo dos e-mails, o Markdown privado e uma tabela com ide
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+<img width="777" height="336" alt="image" src="https://github.com/user-attachments/assets/278c2e6e-4078-4375-93c2-1eca9cfeca57" />
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+<img width="757" height="647" alt="image" src="https://github.com/user-attachments/assets/d752ef40-d356-4f1e-8469-3de1700d0e42" />
+<img width="761" height="517" alt="image" src="https://github.com/user-attachments/assets/ea4a5c62-7d36-4842-a45b-868c6bbb5765" />
+<img width="853" height="682" alt="image" src="https://github.com/user-attachments/assets/a2041cc8-f863-4cf8-a25f-e414d2ab8232" />
+<img width="923" height="236" alt="image" src="https://github.com/user-attachments/assets/224e9a1c-62e6-4aa6-ab3e-dcd1bc92937b" />
+
+Antes de usar o resultado, comparei algumas vagas do Markdown com os e-mails originais para conferir o cargo, a empresa e o link. Depois, verifiquei se as justificativas das notas faziam sentido com os requisitos das vagas e com meu perfil. Por fim, conferi se a lista de acompanhamento incluía as vagas com nota igual ou superior a 80.
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Automatizar esse processo com IA agilizou a leitura dos emails e a avaliação das vagas. Isso também me permitiu criar um “adaptador de currículo” que usa meu perfil profissional para gerar automaticamente um currículo alinhado aos requisitos de cada vaga bem avaliada. Vejo oportunidade para automatizar outras tarefas do meu dia-a-dia.
