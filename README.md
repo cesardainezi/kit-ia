@@ -54,7 +54,11 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Quero organizar e resumir os e-mails que recebo e transformar os alertas de vagas em uma lista que eu possa avaliar. Para isso, vou criar dois assistentes a partir dos modelos do kit de IA.
+
+O primeiro vai organizar meus e-mails, resumir as mensagens e reunir as vagas identificadas e seus links em um arquivo Markdown. O segundo vai ler esse arquivo, comparar cada vaga com meu perfil profissional e atribuir uma nota de 0 a 100 com justificativa. Vou acompanhar as vagas com nota igual ou superior a 80 e decidir em quais quero me candidatar.
+
+Escolhi essa tarefa porque ela faz parte da minha rotina e me ajuda a dedicar mais tempo à análise das oportunidades.
 
 ### Meus Atalhos
 
