@@ -62,20 +62,51 @@ Escolhi essa tarefa porque ela faz parte da minha rotina e me ajuda a dedicar ma
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei o modelo de bom pedido para o Assistente de E-mail, o de pesquisa e decisão para o Avaliador de Vagas e o de delegação com checkpoints para executar os dois em sequência.
+
+Ficaram fixos a leitura dos e-mails, o resumo por assunto ou ação, o Markdown com vagas distintas e a avaliação de 0 a 100 com justificativa e corte de 80. Também aprovo o plano antes da coleta e confiro o Markdown antes da avaliação.
+
+A cada uso, mudam as mensagens fornecidas ou a conta e o período autorizados, além do perfil e dos critérios usados na avaliação.
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+Use a skill Assistente de E-mail para processar as mensagens da caixa de entrada da conta de email indicada de [DD/MM/AAAA às HH:MM] até [DD/MM/AAAA às HH:MM], no fuso America/Sao_Paulo.
+
+Use a caixa de entrada apenas para leitura. Entregue um resumo por assunto ou ação necessária, com os prazos em destaque, e um Markdown privado com as vagas distintas. Preserve os links dos anúncios e atribua um identificador a cada vaga, como V01 ou V02, para uso pelo Avaliador de Vagas.
 ```
 
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+Use a skill Avaliador de Vagas para analisar [Markdown gerado pelo Assistente de E-mail], com base em [perfil e critérios profissionais fornecidos em privado].
+
+Preserve os identificadores da coleta. Entregue uma tabela com a nota de 0 a 100 e a justificativa de cada vaga. Se faltar um dado decisivo, marque a vaga como “Pendente” e indique o que precisa ser confirmado. Liste as vagas com nota igual ou superior a 80 em ordem decrescente para acompanhamento. A decisão de candidatura fica comigo.
 ```
 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+OBJETIVO
+
+Organize meus e-mails, reúna os anúncios de emprego em um arquivo Markdown e avalie quais vagas merecem acompanhamento com base no meu perfil.
+
+CONTEXTO E RECURSOS
+
+Use os dois atalhos em sequência: primeiro o Assistente de E-mail, depois o Avaliador de Vagas. Use o Markdown gerado na primeira etapa como entrada da segunda.
+
+Fonte: [mensagens anexadas OU conta autorizada e período, com data, horário e fuso].
+Critérios de avaliação: [perfil e critérios profissionais fornecidos em privado].
+
+LIMITES
+
+Consulte somente as mensagens autorizadas e use a caixa de entrada apenas para leitura. Mantenha privados os dados dos e-mails, os links dos anúncios e meu perfil. A decisão de candidatura fica comigo.
+
+EXECUÇÃO E SUPERVISÃO
+
+1. Apresente um plano breve com o escopo da leitura, as etapas e as entregas. Aguarde minha aprovação para começar.
+2. Rode o Assistente de E-mail. Entregue um resumo por assunto ou ação necessária, com os prazos em destaque, e um Markdown privado com uma entrada por vaga distinta. Preserve os links e atribua identificadores como V01 e V02. Aguarde minha conferência do arquivo antes de seguir. Se a coleta terminar sem vagas, registre a contagem zero e encerre a rodada.
+3. Rode o Avaliador de Vagas usando o Markdown conferido. Preserve os identificadores e atribua a cada vaga uma nota de 0 a 100, com justificativa baseada no anúncio e nos meus critérios. Se faltar um dado decisivo, marque a vaga como “Pendente” e indique o que precisa ser confirmado.
+
+SUCESSO
+
+Ao final, devo ter o resumo dos e-mails, o Markdown privado e uma tabela com identificador, cargo, nota ou status e justificativa. Liste as vagas com nota igual ou superior a 80 em ordem decrescente para acompanhamento. Informe se nenhuma atingir o corte e apresente o resultado para minha validação.
 ```
 
 ### O Plano da IA
